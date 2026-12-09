@@ -1,0 +1,20 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Web3 生存手册
+  structure:
+    - type: section
+      key: section-1
+      title: Web3 生存手册
+      path: survive-web3
+      description: ""
+      icon: book
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: Web3 生存手册
+          path: docs
+          default: true
+          content:
+            directory: ./survive-web3/docs
+            language: zh
